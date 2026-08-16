@@ -1,16 +1,11 @@
-import json
-from pathlib import Path
-import pandas as pd
-import streamlit as st
-
-from core.rules import evaluate_project, criterion_scores
-from core.assistant import answer_question, compare_alternatives
-from core.generator import generate_plan, fig_to_png_bytes
-from core.evidence import evidence_markdown
-from core.optimizer import optimize_courtyard, draw_candidate, fig_to_png_bytes as optimizer_png
+from rules import evaluate_project, criterion_scores
+from assistant import answer_question, compare_alternatives
+from generator import generate_plan, fig_to_png_bytes
+from evidence import evidence_markdown
+from optimizer import optimize_courtyard, draw_candidate, fig_to_png_bytes as optimizer_png
 
 BASE = Path(__file__).parent
-DATA = BASE / "data"
+DATA = BASE
 
 st.set_page_config(page_title="ArchiReview Copilot v9", page_icon="🏛️", layout="wide")
 st.title("🏛️ ArchiReview Copilot v9")
