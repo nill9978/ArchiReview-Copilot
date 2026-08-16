@@ -1,3 +1,7 @@
+import json
+from pathlib import Path
+import pandas as pd
+import streamlit as st
 from rules import evaluate_project, criterion_scores
 from assistant import answer_question, compare_alternatives
 from generator import generate_plan, fig_to_png_bytes
