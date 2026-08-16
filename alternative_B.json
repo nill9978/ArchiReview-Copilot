@@ -1,0 +1,281 @@
+{
+  "project_name": "Elderly Community Center \u2013 Alternative B (Courtyard)",
+  "project_type": "Elderly Housing / Community Care",
+  "layout_type": "courtyard",
+  "total_floor_area": 1300,
+  "circulation_area": 350,
+  "rooms": [
+    {
+      "id": "ENT",
+      "name": "Main Entrance",
+      "type": "entrance",
+      "area": 30,
+      "min_area": 25,
+      "zone": "public",
+      "daylight_required": false,
+      "external_wall": true
+    },
+    {
+      "id": "LOUNGE",
+      "name": "Common Lounge",
+      "type": "social",
+      "area": 85,
+      "min_area": 70,
+      "zone": "semi-public",
+      "daylight_required": true,
+      "external_wall": true
+    },
+    {
+      "id": "DIN",
+      "name": "Dining Area",
+      "type": "dining",
+      "area": 90,
+      "min_area": 80,
+      "zone": "semi-public",
+      "daylight_required": true,
+      "external_wall": true
+    },
+    {
+      "id": "WORK",
+      "name": "Community Workshop",
+      "type": "workshop",
+      "area": 65,
+      "min_area": 55,
+      "zone": "community",
+      "daylight_required": true,
+      "external_wall": true
+    },
+    {
+      "id": "GARD",
+      "name": "Shared Garden",
+      "type": "outdoor",
+      "area": 220,
+      "min_area": 180,
+      "zone": "community",
+      "daylight_required": true,
+      "external_wall": true
+    },
+    {
+      "id": "PROD",
+      "name": "Productive Garden",
+      "type": "outdoor",
+      "area": 140,
+      "min_area": 100,
+      "zone": "community",
+      "daylight_required": true,
+      "external_wall": true
+    },
+    {
+      "id": "PRIV",
+      "name": "Private Residential Unit",
+      "type": "residential",
+      "area": 32,
+      "min_area": 28,
+      "zone": "private",
+      "daylight_required": true,
+      "external_wall": true
+    },
+    {
+      "id": "NUR",
+      "name": "Staff / Nurse Station",
+      "type": "staff",
+      "area": 28,
+      "min_area": 24,
+      "zone": "staff",
+      "daylight_required": false,
+      "external_wall": false
+    },
+    {
+      "id": "STAFF",
+      "name": "Staff Room",
+      "type": "staff",
+      "area": 35,
+      "min_area": 30,
+      "zone": "staff",
+      "daylight_required": true,
+      "external_wall": true
+    },
+    {
+      "id": "CLIN",
+      "name": "Consultation Room",
+      "type": "clinical",
+      "area": 28,
+      "min_area": 24,
+      "zone": "semi-private",
+      "daylight_required": true,
+      "external_wall": true
+    },
+    {
+      "id": "SERV",
+      "name": "Service / Storage",
+      "type": "service",
+      "area": 30,
+      "min_area": 25,
+      "zone": "service",
+      "daylight_required": false,
+      "external_wall": false
+    },
+    {
+      "id": "WC",
+      "name": "Accessible WC",
+      "type": "service",
+      "area": 8,
+      "min_area": 6,
+      "zone": "service",
+      "daylight_required": false,
+      "external_wall": false
+    }
+  ],
+  "adjacencies": [
+    [
+      "ENT",
+      "LOUNGE"
+    ],
+    [
+      "LOUNGE",
+      "GARD"
+    ],
+    [
+      "DIN",
+      "GARD"
+    ],
+    [
+      "WORK",
+      "GARD"
+    ],
+    [
+      "WORK",
+      "PROD"
+    ],
+    [
+      "NUR",
+      "PRIV"
+    ],
+    [
+      "NUR",
+      "CLIN"
+    ],
+    [
+      "SERV",
+      "DIN"
+    ],
+    [
+      "STAFF",
+      "NUR"
+    ],
+    [
+      "CLIN",
+      "PRIV"
+    ],
+    [
+      "GARD",
+      "PROD"
+    ],
+    [
+      "ENT",
+      "PRIV"
+    ],
+    [
+      "WORK",
+      "PRIV"
+    ]
+  ],
+  "constraints": {
+    "required_adjacencies": [
+      {
+        "rooms": [
+          "ENT",
+          "LOUNGE"
+        ],
+        "severity": "Medium"
+      },
+      {
+        "rooms": [
+          "LOUNGE",
+          "GARD"
+        ],
+        "severity": "High"
+      },
+      {
+        "rooms": [
+          "DIN",
+          "GARD"
+        ],
+        "severity": "Medium"
+      },
+      {
+        "rooms": [
+          "WORK",
+          "GARD"
+        ],
+        "severity": "High"
+      },
+      {
+        "rooms": [
+          "WORK",
+          "PROD"
+        ],
+        "severity": "High"
+      },
+      {
+        "rooms": [
+          "NUR",
+          "PRIV"
+        ],
+        "severity": "High"
+      },
+      {
+        "rooms": [
+          "NUR",
+          "CLIN"
+        ],
+        "severity": "High"
+      },
+      {
+        "rooms": [
+          "SERV",
+          "DIN"
+        ],
+        "severity": "Medium"
+      }
+    ],
+    "avoid_adjacencies": [
+      {
+        "rooms": [
+          "PRIV",
+          "ENT"
+        ],
+        "severity": "High"
+      },
+      {
+        "rooms": [
+          "PRIV",
+          "SERV"
+        ],
+        "severity": "High"
+      },
+      {
+        "rooms": [
+          "WORK",
+          "PRIV"
+        ],
+        "severity": "Medium"
+      },
+      {
+        "rooms": [
+          "LOUNGE",
+          "SERV"
+        ],
+        "severity": "Medium"
+      },
+      {
+        "rooms": [
+          "ENT",
+          "STAFF"
+        ],
+        "severity": "Medium"
+      }
+    ],
+    "max_circulation_ratio": 0.25
+  }
+}
